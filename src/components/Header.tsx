@@ -82,7 +82,7 @@ export function Header() {
               <a
                 key={item.href}
                 href={item.href}
-                className="px-3 py-2 text-sm font-medium text-ink-body hover:text-brand-cyan transition-colors rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                className="px-3 py-2 text-sm font-medium text-ink-body hover:text-brand-cyan hover:bg-brand-cyan-soft focus-visible:text-brand-cyan focus-visible:bg-brand-cyan-soft transition-colors duration-200 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 {item.label}
               </a>
@@ -95,7 +95,7 @@ export function Header() {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center gap-2.5 rounded-xl bg-whatsapp px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-whatsapp-hover hover:shadow-md active:scale-[0.99] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
+              className="inline-flex min-h-[48px] items-center gap-2.5 rounded-xl bg-whatsapp px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 ease-out hover:bg-whatsapp-hover focus-visible:bg-whatsapp-hover hover:shadow-lg hover:shadow-whatsapp/30 focus-visible:shadow-lg focus-visible:shadow-whatsapp/30 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
             >
               <WhatsAppIcon className="h-5 w-5 shrink-0" />
               <span>Orçamento via WhatsApp</span>
@@ -109,7 +109,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Solicitar orçamento via WhatsApp"
-              className="inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-xl bg-whatsapp text-white shadow-sm transition-colors hover:bg-whatsapp-hover active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp"
+              className="inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-xl bg-whatsapp text-white shadow-sm transition-all duration-200 ease-out hover:bg-whatsapp-hover focus-visible:bg-whatsapp-hover hover:shadow-md motion-safe:active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp"
             >
               <WhatsAppIcon className="h-5 w-5" />
             </a>
@@ -120,7 +120,7 @@ export function Header() {
               aria-expanded={drawerOpen}
               aria-controls="mobile-navigation-drawer"
               aria-label="Abrir menu de navegação"
-              className="inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-xl border border-surface-border bg-surface-concrete text-ink-heading transition-colors hover:bg-slate-200/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+              className="inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-xl border border-surface-border bg-surface-concrete text-ink-heading transition-all duration-200 ease-out hover:bg-slate-200/70 hover:border-slate-300 focus-visible:bg-slate-200/70 motion-safe:active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
             >
               <Menu className="h-6 w-6" />
             </button>
@@ -169,7 +169,7 @@ export function Header() {
               type="button"
               onClick={() => setDrawerOpen(false)}
               aria-label="Fechar menu de navegação"
-              className="inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-xl text-ink-heading hover:bg-surface-concrete focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+              className="inline-flex min-h-[48px] min-w-[48px] items-center justify-center rounded-xl text-ink-heading transition-all duration-200 ease-out hover:bg-surface-concrete hover:text-brand-cyan focus-visible:bg-surface-concrete focus-visible:text-brand-cyan motion-safe:active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
             >
               <X className="h-6 w-6" />
             </button>
@@ -185,10 +185,10 @@ export function Header() {
                   <a
                     href={item.href}
                     onClick={closeDrawerFromLink}
-                    className="flex min-h-[48px] items-center justify-between rounded-xl px-4 py-3 font-heading text-base font-semibold text-ink-heading transition-colors hover:bg-brand-cyan-soft hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                    className="group flex min-h-[48px] items-center justify-between rounded-xl px-4 py-3 font-heading text-base font-semibold text-ink-heading transition-colors hover:bg-brand-cyan-soft hover:text-brand-cyan focus-visible:bg-brand-cyan-soft focus-visible:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
                   >
                     <span>{item.label}</span>
-                    <ArrowUpRight className="h-4 w-4 text-slate-400" aria-hidden="true" />
+                    <ArrowUpRight className="h-4 w-4 text-slate-400 transition-all duration-200 group-hover:text-brand-cyan group-focus-visible:text-brand-cyan motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5" aria-hidden="true" />
                   </a>
                 </li>
               ))}
@@ -210,7 +210,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setDrawerOpen(false)}
-              className="flex min-h-[50px] w-full items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-whatsapp-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
+              className="flex min-h-[50px] w-full items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-4 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-200 ease-out hover:bg-whatsapp-hover focus-visible:bg-whatsapp-hover hover:shadow-lg hover:shadow-whatsapp/30 focus-visible:shadow-lg focus-visible:shadow-whatsapp/30 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
             >
               <WhatsAppIcon className="h-5 w-5 shrink-0" />
               <span>Orçamento via WhatsApp</span>

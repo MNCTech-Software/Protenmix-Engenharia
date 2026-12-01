@@ -33,7 +33,7 @@ export default function PrivacyPolicyPage() {
 
           <Link
             href="/"
-            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-surface-border bg-surface-concrete px-4 py-2 text-sm font-semibold text-ink-heading transition-colors hover:border-brand-cyan hover:text-brand-cyan"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-surface-border bg-surface-concrete px-4 py-2 text-sm font-semibold text-ink-heading transition-all duration-200 ease-out hover:border-brand-cyan hover:text-brand-cyan hover:bg-brand-cyan-soft focus-visible:border-brand-cyan focus-visible:text-brand-cyan focus-visible:bg-brand-cyan-soft motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             <span>Voltar ao site</span>

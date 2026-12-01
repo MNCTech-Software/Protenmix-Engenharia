@@ -38,7 +38,7 @@ export function Footer() {
                 href={company.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[46px] items-center gap-2.5 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:border-brand-cyan hover:bg-brand-cyan/15"
+                className="inline-flex min-h-[46px] items-center gap-2.5 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 ease-out hover:border-brand-cyan hover:bg-brand-cyan/15 focus-visible:border-brand-cyan focus-visible:bg-brand-cyan/15 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 <InstagramIcon className="h-4 w-4 text-brand-cyan" />
                 <span>{company.instagramHandle}</span>
@@ -56,7 +56,7 @@ export function Footer() {
               <li>
                 <a
                   href="#inicio"
-                  className="inline-block py-1 text-slate-300 transition-colors hover:text-brand-cyan"
+                  className="inline-block py-1 text-slate-300 transition-all duration-200 hover:text-brand-cyan focus-visible:text-brand-cyan motion-safe:hover:translate-x-1 motion-safe:focus-visible:translate-x-1"
                 >
                   Início
                 </a>
@@ -65,7 +65,7 @@ export function Footer() {
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    className="inline-block py-1 text-slate-300 transition-colors hover:text-brand-cyan"
+                    className="inline-block py-1 text-slate-300 transition-all duration-200 hover:text-brand-cyan focus-visible:text-brand-cyan motion-safe:hover:translate-x-1 motion-safe:focus-visible:translate-x-1"
                   >
                     {item.label}
                   </a>
@@ -117,7 +117,7 @@ export function Footer() {
                       href={company.googleMapsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-slate-300 hover:text-brand-cyan transition-colors inline-flex items-start gap-1"
+                      className="text-slate-300 hover:text-brand-cyan focus-visible:text-brand-cyan transition-colors inline-flex items-start gap-1"
                     >
                       <span>{company.address}</span>
                       <ExternalLink
@@ -139,7 +139,7 @@ export function Footer() {
                   <dd>
                     <a
                       href={`mailto:${company.email}`}
-                      className="text-slate-300 hover:text-brand-cyan transition-colors"
+                      className="text-slate-300 hover:text-brand-cyan focus-visible:text-brand-cyan transition-colors"
                     >
                       {company.email}
                     </a>
@@ -169,7 +169,7 @@ export function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
             <Link
               href="/privacidade"
-              className="text-slate-300 underline-offset-4 hover:text-brand-cyan hover:underline transition-colors"
+              className="text-slate-300 underline-offset-4 hover:text-brand-cyan hover:underline focus-visible:text-brand-cyan focus-visible:underline transition-colors"
             >
               Política de Privacidade &amp; LGPD
             </Link>

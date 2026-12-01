@@ -201,7 +201,7 @@ export function QuoteSection() {
                 href={directSpecialistUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[50px] items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-5 py-3 text-sm font-bold text-white shadow-sm transition-all hover:bg-whatsapp-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
+                className="inline-flex min-h-[50px] items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-5 py-3 text-sm font-bold text-white shadow-sm transition-all duration-200 ease-out hover:bg-whatsapp-hover focus-visible:bg-whatsapp-hover hover:shadow-lg hover:shadow-whatsapp/30 focus-visible:shadow-lg focus-visible:shadow-whatsapp/30 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
               >
                 <WhatsAppIcon className="h-5 w-5 shrink-0" />
                 <span>Falar com um Especialista no WhatsApp</span>
@@ -209,7 +209,7 @@ export function QuoteSection() {
 
               <a
                 href={directMailto}
-                className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl border border-surface-border bg-white px-5 py-3 text-sm font-semibold text-ink-heading transition-all hover:border-brand-cyan hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-xl border border-surface-border bg-white px-5 py-3 text-sm font-semibold text-ink-heading transition-all duration-200 ease-out hover:border-brand-cyan hover:text-brand-cyan hover:bg-brand-cyan-soft hover:shadow-md focus-visible:border-brand-cyan focus-visible:text-brand-cyan focus-visible:bg-brand-cyan-soft motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 <Mail className="h-4 w-4 shrink-0 text-brand-cyan" aria-hidden="true" />
                 <span>Enviar Projeto por E-mail</span>
@@ -435,11 +435,11 @@ export function QuoteSection() {
 
                 <button
                   type="submit"
-                  className="flex min-h-[52px] w-full items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-6 py-3.5 text-base font-bold text-white shadow-sm transition-all hover:bg-whatsapp-hover active:scale-[0.99] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
+                  className="group flex min-h-[52px] w-full items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-6 py-3.5 text-base font-bold text-white shadow-sm transition-all duration-200 ease-out hover:bg-whatsapp-hover focus-visible:bg-whatsapp-hover hover:shadow-lg hover:shadow-whatsapp/30 focus-visible:shadow-lg focus-visible:shadow-whatsapp/30 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
                 >
                   <WhatsAppIcon className="h-5 w-5 shrink-0" />
                   <span>Enviar Solicitação via WhatsApp</span>
-                  <Send className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <Send className="h-4 w-4 shrink-0 transition-transform duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:-translate-y-0.5" aria-hidden="true" />
                 </button>
 
                 <p className="text-center text-xs text-slate-500">

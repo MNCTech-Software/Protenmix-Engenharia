@@ -100,7 +100,7 @@ export function HeroSection() {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[52px] items-center justify-center gap-3 rounded-xl bg-whatsapp px-6 py-3.5 text-base font-bold text-white shadow-lg shadow-black/25 transition-all hover:bg-whatsapp-hover hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2 focus-visible:ring-offset-petrol-deep"
+              className="inline-flex min-h-[52px] items-center justify-center gap-3 rounded-xl bg-whatsapp px-6 py-3.5 text-base font-bold text-white shadow-lg shadow-black/25 transition-all duration-200 ease-out hover:bg-whatsapp-hover focus-visible:bg-whatsapp-hover hover:shadow-xl hover:shadow-whatsapp/30 focus-visible:shadow-xl focus-visible:shadow-whatsapp/30 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2 focus-visible:ring-offset-petrol-deep"
             >
               <WhatsAppIcon className="h-5 w-5 shrink-0" />
               <span>Solicitar Orçamento no WhatsApp</span>
@@ -108,10 +108,10 @@ export function HeroSection() {
 
             <a
               href="#servicos"
-              className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 text-base font-semibold text-white backdrop-blur-sm transition-all hover:bg-white/15 hover:border-brand-cyan/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+              className="group inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 text-base font-semibold text-white backdrop-blur-sm transition-all duration-200 ease-out hover:bg-white/20 hover:border-brand-cyan focus-visible:bg-white/20 focus-visible:border-brand-cyan motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
             >
               <span>Ver Serviços Executados</span>
-              <ArrowDownRight className="h-5 w-5 text-brand-cyan" />
+              <ArrowDownRight className="h-5 w-5 text-brand-cyan transition-transform duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:translate-y-0.5 motion-safe:group-focus-visible:translate-x-0.5 motion-safe:group-focus-visible:translate-y-0.5" />
             </a>
           </div>
         </div>

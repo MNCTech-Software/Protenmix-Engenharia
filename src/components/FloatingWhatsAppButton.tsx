@@ -12,7 +12,7 @@ export function FloatingWhatsAppButton() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Solicitar orçamento no WhatsApp"
-        className="group relative flex min-h-[56px] items-center gap-2.5 rounded-full bg-whatsapp px-4 sm:px-5 py-3.5 text-white shadow-xl shadow-black/25 transition-all duration-200 hover:bg-whatsapp-hover hover:scale-[1.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
+        className="group relative flex min-h-[56px] items-center gap-2.5 rounded-full bg-whatsapp px-4 sm:px-5 py-3.5 text-white shadow-xl shadow-black/25 transition-all duration-200 ease-out hover:bg-whatsapp-hover focus-visible:bg-whatsapp-hover motion-safe:hover:scale-[1.04] motion-safe:focus-visible:scale-[1.04] motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
       >
         {/* Pulso sutil (desativado automaticamente em prefers-reduced-motion pelo CSS global) */}
         <span

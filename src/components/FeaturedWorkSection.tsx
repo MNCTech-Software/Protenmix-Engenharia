@@ -146,16 +146,16 @@ export function FeaturedWorkSection() {
                     height={575}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105"
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#0B1F2A]/90 via-[#0B1F2A]/15 to-transparent opacity-85 transition-opacity group-hover:opacity-95"
+                    className="absolute inset-0 bg-gradient-to-t from-[#0B1F2A]/90 via-[#0B1F2A]/15 to-transparent opacity-85 transition-opacity group-hover:opacity-95 group-focus-visible:opacity-95"
                   />
                   <span className="absolute top-3 left-3 rounded-md bg-[#0B1F2A]/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-sky-200 backdrop-blur-sm border border-white/10">
                     {photo.tag}
                   </span>
-                  <div className="absolute top-3 right-3 flex h-9 w-9 items-center justify-center rounded-lg bg-[#0B1F2A]/75 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan">
+                  <div className="absolute top-3 right-3 flex h-9 w-9 items-center justify-center rounded-lg bg-[#0B1F2A]/75 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan">
                     <ZoomIn className="h-4 w-4" aria-hidden="true" />
                   </div>
                   <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5">
@@ -183,7 +183,7 @@ export function FeaturedWorkSection() {
               return (
                 <article
                   key={item.src}
-                  className="group flex flex-col overflow-hidden rounded-xl border border-surface-border bg-white shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-brand-cyan/40"
+                  className="group flex flex-col overflow-hidden rounded-xl border border-surface-border bg-white shadow-card transition-all duration-300 hover:shadow-card-hover hover:border-brand-cyan/40 has-[:focus-visible]:shadow-card-hover has-[:focus-visible]:border-brand-cyan/40"
                 >
                   <button
                     type="button"
@@ -198,12 +198,12 @@ export function FeaturedWorkSection() {
                       height={763}
                       loading="lazy"
                       decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105"
                     />
                     <span className="absolute top-3 left-3 rounded-md bg-[#0B1F2A]/85 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-200 backdrop-blur-sm border border-white/10">
                       {item.tag}
                     </span>
-                    <div className="absolute top-3 right-3 flex h-8 w-8 items-center justify-center rounded-lg bg-[#0B1F2A]/75 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan">
+                    <div className="absolute top-3 right-3 flex h-8 w-8 items-center justify-center rounded-lg bg-[#0B1F2A]/75 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan">
                       <ZoomIn className="h-4 w-4" aria-hidden="true" />
                     </div>
                   </button>
@@ -241,7 +241,7 @@ export function FeaturedWorkSection() {
               href={company.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] shrink-0 items-center gap-2 rounded-xl border border-surface-border bg-white px-5 py-2.5 text-sm font-semibold text-ink-heading transition-all hover:border-brand-cyan hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+              className="inline-flex min-h-[48px] shrink-0 items-center gap-2 rounded-xl border border-surface-border bg-white px-5 py-2.5 text-sm font-semibold text-ink-heading transition-all duration-200 ease-out hover:border-brand-cyan hover:text-brand-cyan hover:bg-brand-cyan-soft hover:shadow-md focus-visible:border-brand-cyan focus-visible:text-brand-cyan focus-visible:bg-brand-cyan-soft motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
             >
               <InstagramIcon className="h-4 w-4 text-brand-cyan" />
               <span>Ver Instagram Oficial</span>
@@ -285,7 +285,7 @@ export function FeaturedWorkSection() {
                 type="button"
                 onClick={() => setLightboxIndex(null)}
                 aria-label="Fechar galeria"
-                className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl bg-white/10 text-white transition-colors hover:bg-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl bg-white/10 text-white transition-all duration-200 ease-out hover:bg-brand-cyan focus-visible:bg-brand-cyan motion-safe:active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -308,7 +308,7 @@ export function FeaturedWorkSection() {
                   )
                 }
                 aria-label="Imagem anterior"
-                className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-[#07141C]/80 text-white border border-white/15 hover:bg-brand-cyan transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-[#07141C]/80 text-white border border-white/15 hover:bg-brand-cyan hover:border-brand-cyan focus-visible:bg-brand-cyan focus-visible:border-brand-cyan transition-all duration-200 ease-out motion-safe:hover:scale-110 motion-safe:focus-visible:scale-110 motion-safe:active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 <ChevronLeft className="h-5 w-5" />
               </button>
@@ -319,7 +319,7 @@ export function FeaturedWorkSection() {
                   setLightboxIndex((lightboxIndex + 1) % allModalPhotos.length)
                 }
                 aria-label="Próxima imagem"
-                className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-[#07141C]/80 text-white border border-white/15 hover:bg-brand-cyan transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-[#07141C]/80 text-white border border-white/15 hover:bg-brand-cyan hover:border-brand-cyan focus-visible:bg-brand-cyan focus-visible:border-brand-cyan transition-all duration-200 ease-out motion-safe:hover:scale-110 motion-safe:focus-visible:scale-110 motion-safe:active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 <ChevronRight className="h-5 w-5" />
               </button>

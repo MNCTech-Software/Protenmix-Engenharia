@@ -107,11 +107,11 @@ export function ServicesSection() {
               href={servicesWhatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[50px] w-full sm:w-auto shrink-0 items-center justify-center gap-2.5 rounded-xl bg-brand-cyan px-6 py-3 text-sm sm:text-base font-bold text-white shadow-sm transition-all hover:bg-brand-cyan-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan focus-visible:ring-offset-2"
+              className="group inline-flex min-h-[50px] w-full sm:w-auto shrink-0 items-center justify-center gap-2.5 rounded-xl bg-brand-cyan px-6 py-3 text-sm sm:text-base font-bold text-white shadow-sm transition-all duration-200 ease-out hover:bg-brand-cyan-hover focus-visible:bg-brand-cyan-hover hover:shadow-lg hover:shadow-brand-cyan/30 focus-visible:shadow-lg focus-visible:shadow-brand-cyan/30 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan focus-visible:ring-offset-2"
             >
               <WhatsAppIcon className="h-5 w-5 shrink-0" />
               <span>Solicite um orçamento para sua obra</span>
-              <ArrowRight className="h-4 w-4 shrink-0" />
+              <ArrowRight className="h-4 w-4 shrink-0 transition-transform duration-200 motion-safe:group-hover:translate-x-1 motion-safe:group-focus-visible:translate-x-1" />
             </a>
           </div>
         </Reveal>

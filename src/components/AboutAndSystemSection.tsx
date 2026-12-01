@@ -258,7 +258,7 @@ export function AboutAndSystemSection() {
                 className={`min-h-[48px] rounded-lg px-4 py-2.5 text-left sm:text-center text-sm font-bold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan ${
                   activeTab === "protensao-nao-aderente"
                     ? "bg-white text-brand-cyan shadow-sm border border-surface-border/80"
-                    : "text-ink-body hover:text-ink-heading"
+                    : "text-ink-body hover:text-ink-heading hover:bg-white/60 focus-visible:text-ink-heading focus-visible:bg-white/60"
                 }`}
               >
                 Protensão com Cordoalhas (PEAD)
@@ -279,7 +279,7 @@ export function AboutAndSystemSection() {
                 className={`min-h-[48px] rounded-lg px-4 py-2.5 text-left sm:text-center text-sm font-bold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan ${
                   activeTab === "concreto-protendido"
                     ? "bg-white text-brand-cyan shadow-sm border border-surface-border/80"
-                    : "text-ink-body hover:text-ink-heading"
+                    : "text-ink-body hover:text-ink-heading hover:bg-white/60 focus-visible:text-ink-heading focus-visible:bg-white/60"
                 }`}
               >
                 Concreto Protendido (Comparativo)
