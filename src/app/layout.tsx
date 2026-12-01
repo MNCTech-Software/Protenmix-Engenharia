@@ -54,9 +54,8 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  alternates: {
-    canonical: company.siteUrl,
-  },
+  // O canonical é definido em cada página (app/page.tsx e app/privacidade/page.tsx)
+  // para que novas páginas não herdem o da home por engano.
   openGraph: {
     title: seoTitle,
     description: seoDescription,

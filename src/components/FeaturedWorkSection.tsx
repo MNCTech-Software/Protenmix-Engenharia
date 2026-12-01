@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import {
   MapPin,
   ZoomIn,
@@ -19,6 +19,7 @@ import { company } from "@/config/company";
 import { InstagramIcon } from "@/components/icons/BrandIcons";
 import { Reveal } from "@/components/ui/Reveal";
 import { withBasePath } from "@/lib/assets";
+import { useFocusTrap } from "@/hooks/useFocusTrap";
 
 export function FeaturedWorkSection() {
   const allModalPhotos: readonly GalleryPhoto[] = [
@@ -26,6 +27,12 @@ export function FeaturedWorkSection() {
     ...APPLICATION_SHOWCASE,
   ];
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const lightboxPanelRef = useRef<HTMLDivElement>(null);
+  const lightboxCloseRef = useRef<HTMLButtonElement>(null);
+
+  // Ao abrir: foco no botão "Fechar"; Tab fica preso no modal;
+  // ao fechar: o foco volta para a miniatura que abriu a galeria.
+  useFocusTrap(lightboxPanelRef, lightboxIndex !== null, lightboxCloseRef);
 
   useEffect(() => {
     if (lightboxIndex === null) return;
@@ -257,6 +264,7 @@ export function FeaturedWorkSection() {
           onClick={() => setLightboxIndex(null)}
         >
           <div
+            ref={lightboxPanelRef}
             className="relative w-full max-w-4xl overflow-hidden rounded-2xl border border-white/15 bg-petrol-darker shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
@@ -266,13 +274,14 @@ export function FeaturedWorkSection() {
                 <p className="font-heading text-sm sm:text-base font-bold text-white">
                   {activePhoto.title}
                 </p>
-                <p className="text-xs text-slate-400">
+                <p className="text-xs text-slate-400" aria-live="polite">
                   Imagem {lightboxIndex + 1} de {allModalPhotos.length} •{" "}
                   {activePhoto.tag}
                 </p>
               </div>
 
               <button
+                ref={lightboxCloseRef}
                 type="button"
                 onClick={() => setLightboxIndex(null)}
                 aria-label="Fechar galeria"

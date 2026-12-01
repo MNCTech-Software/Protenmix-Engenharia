@@ -1,16 +1,29 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { NAV_ITEMS } from "@/data/content";
 import { company } from "@/config/company";
 import { buildWhatsAppUrl, DEFAULT_WHATSAPP_MESSAGE } from "@/lib/whatsapp";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import { WhatsAppIcon } from "@/components/icons/BrandIcons";
+import { useFocusTrap } from "@/hooks/useFocusTrap";
 
 export function Header() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const drawerPanelRef = useRef<HTMLDivElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const skipFocusRestoreRef = useRef(false);
+
+  useFocusTrap(drawerPanelRef, drawerOpen, closeButtonRef, skipFocusRestoreRef);
+
+  // Fecha o drawer ao seguir um link interno: o foco acompanha a navegação
+  // em vez de voltar para o botão do menu.
+  const closeDrawerFromLink = () => {
+    skipFocusRestoreRef.current = true;
+    setDrawerOpen(false);
+  };
 
   useEffect(() => {
     const onScroll = () => {
@@ -121,6 +134,7 @@ export function Header() {
         role="dialog"
         aria-modal="true"
         aria-label="Menu de navegação"
+        inert={!drawerOpen}
         className={`fixed inset-0 z-50 lg:hidden transition-opacity duration-300 ${
           drawerOpen
             ? "pointer-events-auto opacity-100"
@@ -136,6 +150,7 @@ export function Header() {
 
         {/* Painel Lateral */}
         <div
+          ref={drawerPanelRef}
           className={`fixed inset-y-0 right-0 flex w-full max-w-xs flex-col bg-white shadow-2xl transition-transform duration-300 ease-out ${
             drawerOpen ? "translate-x-0" : "translate-x-full"
           }`}
@@ -143,12 +158,14 @@ export function Header() {
           <div className="flex h-20 items-center justify-between border-b border-surface-border px-5">
             <a
               href="#inicio"
-              onClick={() => setDrawerOpen(false)}
-              className="inline-flex items-center"
+              onClick={closeDrawerFromLink}
+              aria-label={`${company.brandName} — Voltar ao início`}
+              className="inline-flex items-center rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
             >
               <BrandLogo variant="header" />
             </a>
             <button
+              ref={closeButtonRef}
               type="button"
               onClick={() => setDrawerOpen(false)}
               aria-label="Fechar menu de navegação"
@@ -167,11 +184,11 @@ export function Header() {
                 <li key={item.href}>
                   <a
                     href={item.href}
-                    onClick={() => setDrawerOpen(false)}
-                    className="flex min-h-[48px] items-center justify-between rounded-xl px-4 py-3 font-heading text-base font-semibold text-ink-heading transition-colors hover:bg-brand-cyan-soft hover:text-brand-cyan"
+                    onClick={closeDrawerFromLink}
+                    className="flex min-h-[48px] items-center justify-between rounded-xl px-4 py-3 font-heading text-base font-semibold text-ink-heading transition-colors hover:bg-brand-cyan-soft hover:text-brand-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
                   >
                     <span>{item.label}</span>
-                    <ArrowUpRight className="h-4 w-4 text-slate-400" />
+                    <ArrowUpRight className="h-4 w-4 text-slate-400" aria-hidden="true" />
                   </a>
                 </li>
               ))}
@@ -193,7 +210,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setDrawerOpen(false)}
-              className="flex min-h-[50px] w-full items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-whatsapp-hover"
+              className="flex min-h-[50px] w-full items-center justify-center gap-2.5 rounded-xl bg-whatsapp px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-whatsapp-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-whatsapp focus-visible:ring-offset-2"
             >
               <WhatsAppIcon className="h-5 w-5 shrink-0" />
               <span>Orçamento via WhatsApp</span>

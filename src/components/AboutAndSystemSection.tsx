@@ -1,16 +1,47 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { CheckCircle2, FileCheck2, Layers, ShieldAlert } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { withBasePath } from "@/lib/assets";
 
 type SystemTab = "protensao-nao-aderente" | "concreto-protendido";
 
+const TAB_ORDER: readonly SystemTab[] = [
+  "protensao-nao-aderente",
+  "concreto-protendido",
+];
+
 export function AboutAndSystemSection() {
   const [activeTab, setActiveTab] = useState<SystemTab>(
     "protensao-nao-aderente"
   );
+  const tabRefs = useRef<Partial<Record<SystemTab, HTMLButtonElement | null>>>(
+    {}
+  );
+
+  // Padrão WAI-ARIA de abas: ←/→ alternam (em ciclo), Home/End vão às pontas.
+  // Ativação automática: a aba recebe foco e já mostra seu painel.
+  const handleTabKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
+    const currentIndex = TAB_ORDER.indexOf(activeTab);
+    let nextIndex: number | null = null;
+
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+      nextIndex = (currentIndex + 1) % TAB_ORDER.length;
+    } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+      nextIndex = (currentIndex - 1 + TAB_ORDER.length) % TAB_ORDER.length;
+    } else if (event.key === "Home") {
+      nextIndex = 0;
+    } else if (event.key === "End") {
+      nextIndex = TAB_ORDER.length - 1;
+    }
+
+    if (nextIndex === null) return;
+    event.preventDefault();
+    const nextTab = TAB_ORDER[nextIndex];
+    setActiveTab(nextTab);
+    tabRefs.current[nextTab]?.focus();
+  };
 
   return (
     <div className="bg-surface-white bg-blueprint-light border-b border-surface-border">
@@ -216,9 +247,14 @@ export function AboutAndSystemSection() {
                 type="button"
                 role="tab"
                 id="tab-nao-aderente"
+                ref={(el) => {
+                  tabRefs.current["protensao-nao-aderente"] = el;
+                }}
                 aria-selected={activeTab === "protensao-nao-aderente"}
                 aria-controls="panel-nao-aderente"
+                tabIndex={activeTab === "protensao-nao-aderente" ? 0 : -1}
                 onClick={() => setActiveTab("protensao-nao-aderente")}
+                onKeyDown={handleTabKeyDown}
                 className={`min-h-[48px] rounded-lg px-4 py-2.5 text-left sm:text-center text-sm font-bold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan ${
                   activeTab === "protensao-nao-aderente"
                     ? "bg-white text-brand-cyan shadow-sm border border-surface-border/80"
@@ -232,9 +268,14 @@ export function AboutAndSystemSection() {
                 type="button"
                 role="tab"
                 id="tab-concreto-protendido"
+                ref={(el) => {
+                  tabRefs.current["concreto-protendido"] = el;
+                }}
                 aria-selected={activeTab === "concreto-protendido"}
                 aria-controls="panel-concreto-protendido"
+                tabIndex={activeTab === "concreto-protendido" ? 0 : -1}
                 onClick={() => setActiveTab("concreto-protendido")}
+                onKeyDown={handleTabKeyDown}
                 className={`min-h-[48px] rounded-lg px-4 py-2.5 text-left sm:text-center text-sm font-bold transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan ${
                   activeTab === "concreto-protendido"
                     ? "bg-white text-brand-cyan shadow-sm border border-surface-border/80"
@@ -251,8 +292,9 @@ export function AboutAndSystemSection() {
                 id="panel-nao-aderente"
                 role="tabpanel"
                 aria-labelledby="tab-nao-aderente"
+                tabIndex={0}
                 hidden={activeTab !== "protensao-nao-aderente"}
-                className="rounded-xl border border-surface-border bg-white p-6 sm:p-7 shadow-card"
+                className="rounded-xl border border-surface-border bg-white p-6 sm:p-7 shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-cyan-soft text-brand-cyan">
@@ -291,8 +333,9 @@ export function AboutAndSystemSection() {
                 id="panel-concreto-protendido"
                 role="tabpanel"
                 aria-labelledby="tab-concreto-protendido"
+                tabIndex={0}
                 hidden={activeTab !== "concreto-protendido"}
-                className="rounded-xl border border-surface-border bg-white p-6 sm:p-7 shadow-card"
+                className="rounded-xl border border-surface-border bg-white p-6 sm:p-7 shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
               >
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-brand-cyan-soft text-brand-cyan">

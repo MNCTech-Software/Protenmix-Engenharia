@@ -11,6 +11,10 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  alternates: {
+    // Sem isso a página herdava o canonical da home e podia ser tratada como duplicata.
+    canonical: "/privacidade/",
+  },
 };
 
 export default function PrivacyPolicyPage() {
@@ -37,7 +41,11 @@ export default function PrivacyPolicyPage() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16">
+      <main
+        id="conteudo-principal"
+        tabIndex={-1}
+        className="mx-auto max-w-4xl scroll-mt-24 px-4 py-12 sm:px-6 sm:py-16 focus:outline-none"
+      >
         <div className="rounded-2xl border border-surface-border bg-white p-6 sm:p-10 shadow-card">
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-brand-cyan">
             <ShieldCheck className="h-4 w-4" aria-hidden="true" />
