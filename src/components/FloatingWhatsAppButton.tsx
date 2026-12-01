@@ -6,7 +6,7 @@ export function FloatingWhatsAppButton() {
   const whatsappHref = buildWhatsAppUrl(DEFAULT_WHATSAPP_MESSAGE);
 
   return (
-    <div className="fixed bottom-5 right-5 z-30">
+    <div className="fixed bottom-5 right-5 z-30 hidden sm:block">
       <a
         href={whatsappHref}
         target="_blank"

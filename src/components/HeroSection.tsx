@@ -25,8 +25,8 @@ export function HeroSection() {
       icon: MapPin,
     },
     {
-      value: "100% Norma",
-      label: "Rigor ABNT, CREA e NRs do MTE",
+      value: "ABNT e NRs",
+      label: "Execução conforme NBR 6118, NBR 14931 e NRs do MTE",
       icon: ShieldCheck,
     },
   ];

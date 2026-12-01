@@ -8,7 +8,6 @@ import { AdvantagesSection } from "@/components/AdvantagesSection";
 import { FeaturedWorkSection } from "@/components/FeaturedWorkSection";
 import { QuoteSection } from "@/components/QuoteSection";
 import { Footer } from "@/components/Footer";
-import { FloatingWhatsAppButton } from "@/components/FloatingWhatsAppButton";
 
 export const metadata: Metadata = {
   alternates: {
@@ -29,7 +28,6 @@ export default function HomePage() {
         <QuoteSection />
       </main>
       <Footer />
-      <FloatingWhatsAppButton />
     </>
   );
 }

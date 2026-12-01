@@ -10,8 +10,8 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          cyan: "#0095C8",
-          "cyan-hover": "#007BA6",
+          cyan: "#007BA6",
+          "cyan-hover": "#006A8E",
           "cyan-soft": "#E6F5FA",
         },
         petrol: {
@@ -29,8 +29,8 @@ const config: Config = {
           body: "#475569",
         },
         whatsapp: {
-          DEFAULT: "#1EBE5D",
-          hover: "#169C4B",
+          DEFAULT: "#0E7A3B",
+          hover: "#0A6230",
         },
       },
       fontFamily: {
