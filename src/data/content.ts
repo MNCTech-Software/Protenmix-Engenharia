@@ -180,7 +180,7 @@ export const APPLICATION_SHOWCASE: readonly GalleryPhoto[] = [
     title: "Residência em Serra Negra — Bezerros, PE",
     caption:
       "Execução real em casa de alto padrão em Serra Negra, Bezerros (PE): laje protendida esbelta que viabiliza grandes vãos livres, balanços arrojados e integração com a paisagem.",
-    tag: "Serra Negra — Bezerros, PE",
+    tag: "Residencial",
   },
   {
     src: "/images/obra-alphaville-recife.jpg",
@@ -188,7 +188,7 @@ export const APPLICATION_SHOWCASE: readonly GalleryPhoto[] = [
     title: "Residencial Alphaville Recife",
     caption:
       "Equipe técnica em campo na montagem e posicionamento das cordoalhas engraxadas em laje residencial de alto padrão no Alphaville Recife.",
-    tag: "Alphaville — Recife, PE",
+    tag: "Residencial",
   },
   {
     src: "/images/piso-industrial-protendido.jpg",

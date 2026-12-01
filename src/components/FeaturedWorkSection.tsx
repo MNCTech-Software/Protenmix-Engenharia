@@ -171,7 +171,7 @@ export function FeaturedWorkSection() {
 
         {/* Outras Obras & Tipologias Atendidas (Casas com Protensão, Piso Industrial, Comparativo Viga) */}
         <Reveal delayMs={120} className="mt-10">
-          <div className="mb-5 flex items-center justify-between">
+          <div className="mb-6 mt-12 border-t border-surface-border pt-10 flex items-center justify-between">
             <h3 className="text-lg sm:text-xl font-extrabold text-ink-heading">
               Mais Tipologias e Soluções Executadas
             </h3>
@@ -189,7 +189,7 @@ export function FeaturedWorkSection() {
                     type="button"
                     onClick={() => setLightboxIndex(modalIndex)}
                     aria-label={`Ampliar imagem: ${item.title}`}
-                    className="relative aspect-[4/3] w-full overflow-hidden bg-petrol-deep text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                    className="relative aspect-[16/9] w-full overflow-hidden bg-petrol-deep text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
                   >
                     <img
                       src={withBasePath(item.src)}
@@ -203,9 +203,7 @@ export function FeaturedWorkSection() {
                     <span className="absolute top-3 left-3 rounded-md bg-[#0B1F2A]/85 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-200 backdrop-blur-sm border border-white/10">
                       {item.tag}
                     </span>
-                    <div className="absolute top-3 right-3 flex h-8 w-8 items-center justify-center rounded-lg bg-[#0B1F2A]/75 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan">
-                      <ZoomIn className="h-4 w-4" aria-hidden="true" />
-                    </div>
+                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-lg bg-[#0B1F2A]/85 px-2.5 py-1.5 text-xs font-bold text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan"><ZoomIn className="h-3.5 w-3.5" aria-hidden="true" />Ampliar</span>
                   </button>
 
                   <div className="flex flex-1 flex-col p-5">
