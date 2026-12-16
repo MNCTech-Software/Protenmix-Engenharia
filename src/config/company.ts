@@ -2,7 +2,6 @@ export interface FounderProfile {
   name: string;
   role: string;
   yearsOfExperience: string;
-  obrasExperience: string;
 }
 
 export interface CompanyConfig {
@@ -47,9 +46,8 @@ export const company: CompanyConfig = {
   serviceStatesShort: ["PE", "PB", "AL", "RN"],
   siteUrl: "https://www.protenmix.com.br",
   founder: {
-    name: "Eng. Eligio",
+    name: "Eng. Elígio Medeiros",
     role: "Engenheiro Fundador",
-    yearsOfExperience: "+20",
-    obrasExperience: "+50",
+    yearsOfExperience: "40",
   },
 };

@@ -55,11 +55,6 @@ export function ServicesSection() {
           >
             Soluções Completas em Execução de Protensão
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-ink-body sm:text-lg">
-            Atendimento ponta a ponta em canteiro — do fornecimento de insumos
-            certificados à montagem fiel ao projeto estrutural, tensionamento
-            aferido e acabamento final das ancoragens.
-          </p>
         </Reveal>
 
         {/* Grid 3x2 Desktop / 2-col Tablet / 1-col Mobile */}
@@ -90,30 +85,18 @@ export function ServicesSection() {
           ))}
         </div>
 
-        {/* Banner Inferior de Conversão */}
-        <Reveal delayMs={150} className="mt-12">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-xl border border-brand-cyan/25 bg-white p-6 sm:p-8 shadow-card lg:flex-row lg:items-center">
-            <div>
-              <p className="font-heading text-lg sm:text-xl font-bold text-ink-heading">
-                Já possui o projeto estrutural protendido da sua obra?
-              </p>
-              <p className="mt-1 text-sm sm:text-base text-ink-body">
-                Nossa equipe analisa os quantitativos e apresenta uma proposta
-                executiva alinhada ao cronograma do seu canteiro.
-              </p>
-            </div>
-
-            <a
-              href={servicesWhatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex min-h-[50px] w-full sm:w-auto shrink-0 items-center justify-center gap-2.5 rounded-xl bg-brand-cyan px-6 py-3 text-sm sm:text-base font-bold text-white shadow-sm transition-all duration-200 ease-out hover:bg-brand-cyan-hover focus-visible:bg-brand-cyan-hover hover:shadow-lg hover:shadow-brand-cyan/30 focus-visible:shadow-lg focus-visible:shadow-brand-cyan/30 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan focus-visible:ring-offset-2"
-            >
-              <WhatsAppIcon className="h-5 w-5 shrink-0" />
-              <span>Solicite um orçamento para sua obra</span>
-              <ArrowRight className="h-4 w-4 shrink-0 transition-transform duration-200 motion-safe:group-hover:translate-x-1 motion-safe:group-focus-visible:translate-x-1" />
-            </a>
-          </div>
+        {/* CTA de Conversão */}
+        <Reveal delayMs={150} className="mt-10 flex justify-center">
+          <a
+            href={servicesWhatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex min-h-[50px] w-full sm:w-auto shrink-0 items-center justify-center gap-2.5 rounded-xl bg-brand-cyan px-6 py-3 text-sm sm:text-base font-bold text-white shadow-sm transition-all duration-200 ease-out hover:bg-brand-cyan-hover focus-visible:bg-brand-cyan-hover hover:shadow-lg hover:shadow-brand-cyan/30 focus-visible:shadow-lg focus-visible:shadow-brand-cyan/30 motion-safe:hover:-translate-y-0.5 motion-safe:focus-visible:-translate-y-0.5 motion-safe:active:translate-y-0 motion-safe:active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan focus-visible:ring-offset-2"
+          >
+            <WhatsAppIcon className="h-5 w-5 shrink-0" />
+            <span>Solicite um orçamento para sua obra</span>
+            <ArrowRight className="h-4 w-4 shrink-0 transition-transform duration-200 motion-safe:group-hover:translate-x-1 motion-safe:group-focus-visible:translate-x-1" />
+          </a>
         </Reveal>
       </div>
     </section>

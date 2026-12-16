@@ -21,7 +21,7 @@ const inter = Inter({
 const seoTitle =
   "Protenmix Engenharia | Execução de Protensão em Recife e Nordeste";
 const seoDescription =
-  "Especialistas em execução de protensão com cordoalhas engraxadas em PE, PB, AL e RN. Liderança técnica do Eng. Eligio (+20 anos e +50 obras de experiência). Solicite seu orçamento.";
+  "Especialistas em execução de protensão com cordoalhas engraxadas em PE, PB, AL e RN. Liderança técnica do Eng. Elígio Medeiros (mais de 40 anos de experiência). Solicite seu orçamento.";
 
 export const viewport: Viewport = {
   width: "device-width",

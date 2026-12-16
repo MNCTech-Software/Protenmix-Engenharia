@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowDownRight, ShieldCheck, MapPin, Award, Building2 } from "lucide-react";
+import { ArrowDownRight, ShieldCheck, MapPin, Award } from "lucide-react";
 import { company } from "@/config/company";
 import { buildWhatsAppUrl, DEFAULT_WHATSAPP_MESSAGE } from "@/lib/whatsapp";
 import { withBasePath } from "@/lib/assets";
@@ -13,11 +13,6 @@ export function HeroSection() {
       value: `${company.founder.yearsOfExperience} Anos`,
       label: `Experiência do ${company.founder.name} na área`,
       icon: Award,
-    },
-    {
-      value: `${company.founder.obrasExperience} Obras`,
-      label: `No currículo do ${company.founder.name} (fundador)`,
-      icon: Building2,
     },
     {
       value: "4 Estados",
@@ -85,13 +80,9 @@ export function HeroSection() {
 
           {/* Subheadline B2B */}
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg sm:leading-relaxed">
-            Transformamos projetos estruturais em lajes mais leves, econômicas e
-            rápidas de executar com cordoalhas engraxadas. Atuação B2B para
-            construtoras e engenharias em{" "}
-            <strong className="font-semibold text-white">
-              PE, PB, AL e RN
-            </strong>
-            .
+            Executamos o sistema de protensão em total conformidade com o projeto
+            estrutural, resultando em estruturas mais econômicas, esbeltas e
+            mais duráveis.
           </p>
 
           {/* Grupo de CTAs */}
@@ -118,13 +109,13 @@ export function HeroSection() {
 
         {/* Barra de Autoridade Integrada (Glass Strip) */}
         <div className="mt-12 lg:mt-16 rounded-2xl border border-white/15 bg-[#07141C]/85 p-5 sm:p-6 backdrop-blur-md shadow-2xl">
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0 lg:divide-x lg:divide-white/10">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-3 md:gap-0 md:divide-x md:divide-white/10">
             {metrics.map((metric) => {
               const IconComponent = metric.icon;
               return (
                 <div
                   key={metric.value}
-                  className="flex items-start gap-3.5 lg:px-6 first:lg:pl-2 last:lg:pr-2"
+                  className="flex items-start gap-3.5 md:px-6 first:md:pl-2 last:md:pr-2"
                 >
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-cyan/30 bg-brand-cyan/15 text-brand-cyan">
                     <IconComponent className="h-5 w-5" aria-hidden="true" />

@@ -1,12 +1,5 @@
 import React from "react";
-import {
-  Zap,
-  Maximize2,
-  Layers,
-  TrendingDown,
-  Sparkles,
-  ShieldCheck,
-} from "lucide-react";
+import { Zap, Maximize2, TrendingDown } from "lucide-react";
 import { ADVANTAGES_LIST, type AdvantageItem } from "@/data/content";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -17,14 +10,8 @@ function AdvantageIcon({ name }: { name: AdvantageItem["iconName"] }) {
       return <Zap {...props} />;
     case "maximize-2":
       return <Maximize2 {...props} />;
-    case "layers":
-      return <Layers {...props} />;
     case "trending-down":
       return <TrendingDown {...props} />;
-    case "sparkles":
-      return <Sparkles {...props} />;
-    case "shield-check":
-      return <ShieldCheck {...props} />;
   }
 }
 
@@ -60,8 +47,8 @@ export function AdvantagesSection() {
           </p>
         </Reveal>
 
-        {/* Grid Escaneável 3x2 Desktop / 2-col Tablet */}
-        <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Grid Escaneável 3 colunas simétricas em Tablet/Desktop / 1 coluna Mobile */}
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           {ADVANTAGES_LIST.map((item, index) => (
             <Reveal key={item.title} delayMs={(index % 3) * 70}>
               <article className="group flex h-full flex-col justify-between rounded-xl border border-white/10 bg-[#112836]/80 p-6 backdrop-blur-sm transition-all duration-300 hover:border-brand-cyan/60 hover:bg-[#132E3E]">

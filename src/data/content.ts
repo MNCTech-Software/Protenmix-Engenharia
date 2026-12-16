@@ -30,9 +30,9 @@ export const SERVICES_LIST: readonly ServiceItem[] = [
   {
     id: "fornecimento-insumos",
     number: "01",
-    title: "Fornecimento de Materiais e Insumos",
+    title: "Fornecimento dos Acessórios de Ancoragens",
     description:
-      "Todos os acessórios certificados necessários para ancoragens ativas e passivas, entregues com rastreabilidade técnica para a obra.",
+      "Acessórios necessários para ancoragens ativas e passivas.",
     iconName: "package-check",
   },
   {
@@ -40,7 +40,7 @@ export const SERVICES_LIST: readonly ServiceItem[] = [
     number: "02",
     title: "Montagem e Posicionamento de Cabos",
     description:
-      "Instalação precisa das cordoalhas na fôrma seguindo rigorosamente o traçado, as cadeirinhas e as cotas do projeto estrutural fornecido.",
+      "Instalação precisa das cordoalhas na fôrma seguindo rigorosamente o traçado em conformidade com as cotas do projeto estrutural fornecido.",
     iconName: "ruler",
   },
   {
@@ -48,7 +48,7 @@ export const SERVICES_LIST: readonly ServiceItem[] = [
     number: "03",
     title: "Protensão e Alongamento",
     description:
-      "Tensionamento controlado após a concretagem com macacos hidráulicos calibrados e aferidos, com emissão de relatórios técnicos de alongamento.",
+      "Tensionamento controlado é executado após os resultados obtidos de laboratório da resistência do concreto estarem compatíveis com os valores especificados em projeto.",
     iconName: "gauge",
   },
   {
@@ -56,7 +56,7 @@ export const SERVICES_LIST: readonly ServiceItem[] = [
     number: "04",
     title: "Corte de Pontas e Grauteamento",
     description:
-      "Acabamento final das ancoragens com corte técnico das sobras de cordoalhas, vedação protetora e preenchimento dos nichos com graute.",
+      "Acabamento final das ancoragens com corte técnico das sobras de cordoalhas da ancoragem ativa, colocação de graxa anticorrosiva e preenchimento dos nichos com graute tix.",
     iconName: "scissors",
   },
   {
@@ -64,7 +64,7 @@ export const SERVICES_LIST: readonly ServiceItem[] = [
     number: "05",
     title: "Equipamentos de Protensão",
     description:
-      "Conjuntos completos de macacos hidráulicos e bombas elétricas de alta precisão com manutenção preventiva e certificados de calibração em dia.",
+      "Disponibilização de conjuntos completos de macacos, bombas hidráulicas-elétricas com manutenção e calibração em dia.",
     iconName: "wrench",
   },
   {
@@ -81,20 +81,14 @@ export interface AdvantageItem {
   title: string;
   description: string;
   metricTag: string;
-  iconName:
-    | "zap"
-    | "maximize-2"
-    | "layers"
-    | "trending-down"
-    | "sparkles"
-    | "shield-check";
+  iconName: "zap" | "maximize-2" | "trending-down";
 }
 
 export const ADVANTAGES_LIST: readonly AdvantageItem[] = [
   {
     title: "Desforma mais rápida",
     description:
-      "Retirada antecipada das fôrmas, acelerando o giro de equipamentos e o cronograma da obra.",
+      "Permite retirar as fôrmas em menos tempo (no ato da protensão), otimizando o giro de equipamentos e a produtividade da obra.",
     metricTag: "Giro de Fôrmas",
     iconName: "zap",
   },
@@ -102,36 +96,15 @@ export const ADVANTAGES_LIST: readonly AdvantageItem[] = [
     title: "Vãos maiores e menos pilares",
     description:
       "Liberdade arquitetônica e melhor aproveitamento de garagens e plantas livres.",
-    metricTag: "Amplitude Estrutural",
+    metricTag: "Esbeltez Estrutural",
     iconName: "maximize-2",
-  },
-  {
-    title: "Lajes mais esbeltas e leves",
-    description:
-      "Redução da espessura da laje e do peso próprio, aliviando cargas nas fundações.",
-    metricTag: "Menor Peso Próprio",
-    iconName: "layers",
   },
   {
     title: "Economia de materiais",
     description:
-      "Menor consumo global de aço passivo, volume de concreto e madeira de fôrma.",
+      "Menor consumo global de aço passivo (convencional), volume de concreto e de fôrma.",
     metricTag: "Eficiência Direta",
     iconName: "trending-down",
-  },
-  {
-    title: "Canteiro limpo e organizado",
-    description:
-      "Cabos entregues prontos para montagem, reduzindo perdas, entulho e retrabalho.",
-    metricTag: "Produtividade",
-    iconName: "sparkles",
-  },
-  {
-    title: "Alta durabilidade",
-    description:
-      "Dupla proteção (graxa especial + capa de PEAD) que blinda o aço contra corrosão e evita fissuras.",
-    metricTag: "Proteção Dupla PEAD",
-    iconName: "shield-check",
   },
 ];
 

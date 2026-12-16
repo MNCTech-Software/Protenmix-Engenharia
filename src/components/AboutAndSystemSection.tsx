@@ -64,8 +64,7 @@ export function AboutAndSystemSection() {
               className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl"
             >
               Engenharia de Execução Focada em{" "}
-              <span className="text-brand-cyan">Produtividade e Segurança</span>{" "}
-              no Canteiro
+              <span className="text-brand-cyan">Produtividade</span> na Obra
             </h2>
 
             <p className="mt-5 text-base leading-relaxed text-ink-body sm:text-lg">
@@ -79,15 +78,11 @@ export function AboutAndSystemSection() {
               </strong>
               , sob a liderança técnica do seu fundador, o{" "}
               <strong className="font-semibold text-ink-heading">
-                Engenheiro Eligio
+                Engenheiro Elígio Medeiros
               </strong>
               , profissional com{" "}
               <strong className="font-semibold text-ink-heading">
-                mais de 20 anos de experiência
-              </strong>{" "}
-              e{" "}
-              <strong className="font-semibold text-ink-heading">
-                mais de 50 obras
+                mais de 40 anos de experiência
               </strong>{" "}
               em sua trajetória na engenharia.
             </p>
@@ -101,13 +96,13 @@ export function AboutAndSystemSection() {
               (como NBR 6118 e NBR 14931) e Normas Regulamentadoras (
               <strong className="font-medium text-ink-heading">NRs</strong>) do
               Ministério do Trabalho e Emprego — impulsionando a produtividade
-              do canteiro de obras com qualidade, rastreabilidade e
+              da obra, reduzindo o tempo de escoramento com qualidade e
               credibilidade.
             </p>
 
             <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
               {[
-                "Equipe própria treinada em canteiro",
+                "Equipe própria",
                 "Equipamentos aferidos com laudo",
                 "Relatórios técnicos de alongamento",
                 "Atuação em PE, PB, AL e RN",
@@ -151,13 +146,6 @@ export function AboutAndSystemSection() {
                 a protensão rigorosamente conforme o projeto estrutural
                 fornecido.”
               </blockquote>
-
-              <p className="mt-4 text-xs sm:text-sm leading-relaxed text-ink-body">
-                Não comercializamos cálculo ou elaboração de projetos
-                estruturais: somos o braço especialista de campo que materializa
-                o projeto do seu calculista com precisão milimétrica nas cotas,
-                tensionamento controlado e cumprimento de cronograma.
-              </p>
             </div>
           </Reveal>
         </div>
@@ -324,8 +312,8 @@ export function AboutAndSystemSection() {
                   <strong className="font-semibold text-ink-heading">
                     dispensando bainhas metálicas e injeção de nata de cimento
                   </strong>{" "}
-                  — garantindo mais rapidez de montagem, limpeza no canteiro e
-                  proteção anticorrosiva superior.
+                  — garantindo mais economia, rapidez de montagem, limpeza no
+                  canteiro e proteção anticorrosiva superior.
                 </p>
               </article>
 
