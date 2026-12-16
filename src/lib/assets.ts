@@ -2,7 +2,7 @@ const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 /**
  * Prefixa caminhos de assets locais (/images/...) com o basePath ativo
- * (ex: "/protenmix" no GitHub Pages ou "" em domínio próprio).
+ * (ex: "/Protenmix-Engenharia" no GitHub Pages ou "" localmente / em domínio próprio).
  */
 export function withBasePath(path: string): string {
   if (!path) return path;
