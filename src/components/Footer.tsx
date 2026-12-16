@@ -1,6 +1,13 @@
 import React from "react";
 import Link from "next/link";
-import { MapPin, Mail, Clock, ExternalLink, ShieldCheck } from "lucide-react";
+import {
+  MapPin,
+  Phone,
+  Mail,
+  Clock,
+  ExternalLink,
+  ShieldCheck,
+} from "lucide-react";
 import { company } from "@/config/company";
 import { NAV_ITEMS } from "@/data/content";
 import { BrandLogo } from "@/components/ui/BrandLogo";
@@ -124,6 +131,24 @@ export function Footer() {
                         className="h-3.5 w-3.5 shrink-0 mt-1 opacity-70"
                         aria-hidden="true"
                       />
+                    </a>
+                  </dd>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2.5">
+                <Phone
+                  className="h-4 w-4 shrink-0 text-brand-cyan"
+                  aria-hidden="true"
+                />
+                <div>
+                  <dt className="sr-only">Telefone / WhatsApp</dt>
+                  <dd>
+                    <a
+                      href={`tel:+${company.whatsappNumber}`}
+                      className="text-slate-300 hover:text-brand-cyan focus-visible:text-brand-cyan transition-colors"
+                    >
+                      {company.whatsappDisplay}
                     </a>
                   </dd>
                 </div>

@@ -15,8 +15,8 @@ Todos os dados cadastrais, telefone comercial, CNPJ e registro CREA estão centr
 - `src/config/company.ts`
 
 Campos prontos para atualização antes do lançamento:
-- `whatsappNumber`: Substituir `"5581999999999"` pelo número oficial com DDI + DDD (apenas dígitos).
-- `whatsappDisplay`: Número formatado para exibição.
+- `whatsappNumber`: Número oficial do WhatsApp Comercial com DDI + DDD (apenas dígitos, ex.: `"5581993999340"`).
+- `whatsappDisplay`: Número formatado para exibição (ex.: `"(81) 99399-9340"`).
 - `cnpj`: Conferir o CNPJ oficial antes da publicação.
 - `creaRegistration`: Preencher caso deseje exibir o número do CREA no rodapé (se mantido vazio `""`, o rodapé exibe automaticamente *"Conformidade técnica CREA, ABNT e NRs"*).
 

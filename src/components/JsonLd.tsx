@@ -14,6 +14,7 @@ export function JsonLd() {
     image: `${company.siteUrl}/images/hero-protensao.jpg`,
     description:
       "Empresa de engenharia civil B2B especializada exclusivamente na execução de serviços de protensão não aderente com cordoalhas engraxadas em Recife e no Nordeste (PE, PB, AL e RN).",
+    telephone: `+${company.whatsappNumber}`,
     email: company.email,
     taxID: company.cnpj,
     priceRange: "$$$",

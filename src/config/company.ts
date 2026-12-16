@@ -28,8 +28,8 @@ export const company: CompanyConfig = {
   legalName: "Protenmix Engenharia Ltda",
   cnpj: "29.550.417/1000-00", // TODO: Verificar CNPJ oficial antes do lançamento em produção
   creaRegistration: "", // Se preenchido (ex: "CREA-PE 000000"), será exibido automaticamente no rodapé
-  whatsappNumber: "5581999999999", // TODO: Substituir pelo novo número oficial do WhatsApp Comercial da Protenmix
-  whatsappDisplay: "Em atualização",
+  whatsappNumber: "5581993999340",
+  whatsappDisplay: "(81) 99399-9340",
   email: "protenmix@protenmix.com.br",
   instagramHandle: "@protenmix.engenharia",
   instagramUrl: "https://www.instagram.com/protenmix.engenharia/",
