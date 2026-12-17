@@ -8,7 +8,6 @@ import {
   ChevronLeft,
   ChevronRight,
   ExternalLink,
-  CheckCircle2,
 } from "lucide-react";
 import {
   FEATURED_WORK,
@@ -63,6 +62,8 @@ export function FeaturedWorkSection() {
 
   const activePhoto =
     lightboxIndex !== null ? allModalPhotos[lightboxIndex] : null;
+  const activeModalCaption =
+    activePhoto?.overlayCaption ?? activePhoto?.caption ?? null;
 
   return (
     <section
@@ -82,51 +83,28 @@ export function FeaturedWorkSection() {
               id="heading-obras"
               className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl"
             >
-              Obra em Destaque &amp; Aplicações
+              Algumas de nossas obras executadas
             </h2>
-            <p className="mt-3 text-base leading-relaxed text-ink-body sm:text-lg">
-              Registros reais da equipe Protenmix em canteiro de obras: montagem
-              limpa, traçado preciso e cumprimento rigoroso do projeto
-              estrutural.
-            </p>
           </div>
         </Reveal>
 
         {/* Card Principal — Galeria de Arte Maraçani França (Piedade - Jaboatão dos Guararapes) */}
         <Reveal delayMs={80} className="mt-10">
           <div className="overflow-hidden rounded-2xl border border-surface-border bg-surface-concrete p-6 sm:p-8 shadow-card">
-            <div className="flex flex-col justify-between gap-6 border-b border-surface-border pb-6 lg:flex-row lg:items-center">
-              <div>
-                <div className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand-cyan">
-                  <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span>{FEATURED_WORK.location}</span>
-                </div>
-                <h3 className="mt-1.5 text-xl sm:text-2xl font-extrabold text-ink-heading">
-                  {FEATURED_WORK.title}
-                </h3>
-                <p className="mt-2 text-sm sm:text-base text-ink-body">
-                  <strong className="font-semibold text-ink-heading">
-                    Escopo executado:
-                  </strong>{" "}
-                  {FEATURED_WORK.scope}
-                </p>
+            <div className="border-b border-surface-border pb-6">
+              <div className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand-cyan">
+                <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
+                <span>{FEATURED_WORK.location}</span>
               </div>
-
-              {/* Badges Técnicas */}
-              <div className="flex flex-wrap gap-2">
-                {FEATURED_WORK.badges.map((badge) => (
-                  <span
-                    key={badge}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-brand-cyan/25 bg-white px-3 py-1.5 text-xs font-bold text-ink-heading shadow-sm"
-                  >
-                    <CheckCircle2
-                      className="h-3.5 w-3.5 text-brand-cyan"
-                      aria-hidden="true"
-                    />
-                    {badge}
-                  </span>
-                ))}
-              </div>
+              <h3 className="mt-1.5 text-xl sm:text-2xl font-extrabold text-ink-heading">
+                {FEATURED_WORK.title}
+              </h3>
+              <p className="mt-2 text-sm sm:text-base text-ink-body">
+                <strong className="font-semibold text-ink-heading">
+                  Escopo executado:
+                </strong>{" "}
+                {FEATURED_WORK.scope}
+              </p>
             </div>
 
             {/* As 2 Fotos Reais da Obra Galeria de Arte Maraçani França */}
@@ -150,7 +128,7 @@ export function FeaturedWorkSection() {
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#0B1F2A]/90 via-[#0B1F2A]/15 to-transparent opacity-85 transition-opacity group-hover:opacity-95 group-focus-visible:opacity-95"
+                    className="absolute inset-0 bg-gradient-to-t from-[#0B1F2A]/90 via-[#0B1F2A]/20 to-transparent opacity-90 transition-opacity group-hover:opacity-95 group-focus-visible:opacity-95"
                   />
                   <span className="absolute top-3 left-3 rounded-md bg-[#0B1F2A]/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-sky-200 backdrop-blur-sm border border-white/10">
                     {photo.tag}
@@ -158,26 +136,22 @@ export function FeaturedWorkSection() {
                   <div className="absolute top-3 right-3 flex h-9 w-9 items-center justify-center rounded-lg bg-[#0B1F2A]/75 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan">
                     <ZoomIn className="h-4 w-4" aria-hidden="true" />
                   </div>
-                  <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5">
-                    <p className="text-xs sm:text-sm font-medium leading-snug text-slate-100">
-                      {photo.caption}
-                    </p>
-                  </div>
+                  {photo.overlayCaption && (
+                    <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5">
+                      <p className="text-xs sm:text-sm font-medium leading-snug text-slate-100">
+                        {photo.overlayCaption}
+                      </p>
+                    </div>
+                  )}
                 </button>
               ))}
             </div>
           </div>
         </Reveal>
 
-        {/* Outras Obras & Tipologias Atendidas (Casas com Protensão, Piso Industrial, Comparativo Viga) */}
-        <Reveal delayMs={120} className="mt-10">
-          <div className="mb-6 mt-12 border-t border-surface-border pt-10 flex items-center justify-between">
-            <h3 className="text-lg sm:text-xl font-extrabold text-ink-heading">
-              Mais Tipologias e Soluções Executadas
-            </h3>
-          </div>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+        {/* Grade direta de outras obras executadas e ilustrações técnicas (pronta para receber novas fotos do cliente via APPLICATION_SHOWCASE em src/data/content.ts) */}
+        <Reveal delayMs={120} className="mt-8">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {APPLICATION_SHOWCASE.map((item, idx) => {
               const modalIndex = FEATURED_WORK.photos.length + idx;
               return (
@@ -189,7 +163,7 @@ export function FeaturedWorkSection() {
                     type="button"
                     onClick={() => setLightboxIndex(modalIndex)}
                     aria-label={`Ampliar imagem: ${item.title}`}
-                    className="relative aspect-[16/9] w-full overflow-hidden bg-petrol-deep text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
+                    className="relative aspect-[4/3] w-full overflow-hidden bg-petrol-deep text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan"
                   >
                     <img
                       src={withBasePath(item.src)}
@@ -200,19 +174,36 @@ export function FeaturedWorkSection() {
                       decoding="async"
                       className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105"
                     />
+                    {item.overlayCaption && (
+                      <div
+                        aria-hidden="true"
+                        className="absolute inset-0 bg-gradient-to-t from-[#0B1F2A]/90 via-[#0B1F2A]/25 to-transparent opacity-90 transition-opacity group-hover:opacity-95 group-focus-visible:opacity-95"
+                      />
+                    )}
                     <span className="absolute top-3 left-3 rounded-md bg-[#0B1F2A]/85 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-200 backdrop-blur-sm border border-white/10">
                       {item.tag}
                     </span>
-                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-lg bg-[#0B1F2A]/85 px-2.5 py-1.5 text-xs font-bold text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan"><ZoomIn className="h-3.5 w-3.5" aria-hidden="true" />Ampliar</span>
+                    <span className="absolute top-3 right-3 inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0B1F2A]/80 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan">
+                      <ZoomIn className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    {item.overlayCaption && (
+                      <div className="absolute bottom-0 inset-x-0 p-4">
+                        <p className="text-xs sm:text-sm font-medium leading-snug text-slate-100 drop-shadow-sm">
+                          {item.overlayCaption}
+                        </p>
+                      </div>
+                    )}
                   </button>
 
-                  <div className="flex flex-1 flex-col p-5">
+                  <div className="flex flex-1 flex-col justify-center p-4 sm:p-5">
                     <h4 className="font-heading text-base font-bold text-ink-heading group-hover:text-brand-cyan transition-colors">
                       {item.title}
                     </h4>
-                    <p className="mt-2 text-xs sm:text-sm leading-relaxed text-ink-body">
-                      {item.caption}
-                    </p>
+                    {item.caption && (
+                      <p className="mt-2 text-xs sm:text-sm leading-relaxed text-ink-body">
+                        {item.caption}
+                      </p>
+                    )}
                   </div>
                 </article>
               );
@@ -324,11 +315,13 @@ export function FeaturedWorkSection() {
             </div>
 
             {/* Legenda */}
-            <div className="border-t border-white/10 px-4 py-3.5 sm:px-6">
-              <p className="text-xs sm:text-sm text-slate-200">
-                {activePhoto.caption}
-              </p>
-            </div>
+            {activeModalCaption && (
+              <div className="border-t border-white/10 px-4 py-3.5 sm:px-6">
+                <p className="text-xs sm:text-sm text-slate-200">
+                  {activeModalCaption}
+                </p>
+              </div>
+            )}
           </div>
         </div>
       )}

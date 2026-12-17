@@ -112,7 +112,10 @@ export interface GalleryPhoto {
   src: string;
   alt: string;
   title: string;
-  caption: string;
+  /** Legenda exibida dentro da foto (overlay inferior legível). */
+  overlayCaption?: string;
+  /** Descrição opcional exibida abaixo da foto (quando aplicável). */
+  caption?: string;
   tag: string;
 }
 
@@ -121,62 +124,59 @@ export const FEATURED_WORK = {
   location: "Piedade — Jaboatão dos Guararapes, PE",
   scope:
     "Execução de protensão com cordoalhas engraxadas em laje nervurada.",
-  badges: [
-    "Laje Nervurada Protendida",
-    "Cordoalhas Engraxadas PEAD",
-    "Execução em Canteiro",
-  ],
   photos: [
     {
       src: "/images/obra-galeria-1.jpg",
-      alt: "Equipe da Protenmix Engenharia na montagem e conferência das cordoalhas engraxadas azuis em laje nervurada da Galeria de Arte Maraçani França — Piedade, Jaboatão dos Guararapes - PE",
+      alt: "Galeria de Artes Maraçani França montagem das cordoalhas - Piedade, Jaboatão dos Guararapes.",
       title: "Galeria de Arte Maraçani França — Montagem e Conferência",
-      caption:
-        "Equipe técnica da Protenmix em campo posicionando e conferindo as cordoalhas engraxadas revestidas em PEAD azul nas nervuras da laje em Piedade, Jaboatão dos Guararapes - PE.",
+      overlayCaption:
+        "Galeria de Artes Maraçani França montagem das cordoalhas - Piedade, Jaboatão dos Guararapes.",
       tag: "Montagem de Cordoalhas",
     },
     {
       src: "/images/obra-galeria-2.jpg",
-      alt: "Execução e concretagem bombeada da laje nervurada protendida na Galeria de Arte Maraçani França em Piedade — Jaboatão dos Guararapes, PE",
+      alt: "Galeria de Artes Maraçani França concretagem da laje - Piedade, Jaboatão dos Guararapes.",
       title: "Galeria de Arte Maraçani França — Etapa de Concretagem",
-      caption:
-        "Acompanhamento técnico durante o lançamento de concreto bombeado sobre a laje nervurada protendida na Galeria de Arte Maraçani França (Piedade — Jaboatão dos Guararapes).",
+      overlayCaption:
+        "Galeria de Artes Maraçani França concretagem da laje - Piedade, Jaboatão dos Guararapes.",
       tag: "Acompanhamento de Concretagem",
     },
   ] satisfies readonly GalleryPhoto[],
 };
 
+/**
+ * Galeria de outras obras executadas e comparativo técnico.
+ *
+ * NOTA PARA ATUALIZAÇÕES FUTURAS DO CLIENTE:
+ * - Para adicionar novas fotos de obras enviadas pelo cliente:
+ *   1. Salve a imagem em `public/images/<nome-do-arquivo>.jpg`.
+ *   2. Adicione um novo objeto `GalleryPhoto` nesta lista com `src`, `alt`, `title`, `overlayCaption` e `tag`.
+ * - Figura 3 ("Desempenho Sem Fissuras"):
+ *   Quando o cliente enviar a ilustração atualizada (legível, com representação da curva côncava para baixo),
+ *   substitua o arquivo `public/images/comparativo-viga-protensao.jpg` (ou atualize o campo `src` abaixo).
+ */
 export const APPLICATION_SHOWCASE: readonly GalleryPhoto[] = [
   {
     src: "/images/casas-com-protensao.jpg",
-    alt: "Obra residencial em Serra Negra, Bezerros - Pernambuco, executada com laje nervurada e sistema de protensão pela Protenmix Engenharia",
-    title: "Residência em Serra Negra — Bezerros, PE",
-    caption:
-      "Execução real em casa de alto padrão em Serra Negra, Bezerros (PE): laje protendida esbelta que viabiliza grandes vãos livres, balanços arrojados e integração com a paisagem.",
+    alt: "Serra Negra, Bezerros - montagem das cordoalhas.",
+    title: "Residência em Serra Negra – Bezerros - PE",
+    overlayCaption: "Serra Negra, Bezerros - montagem das cordoalhas.",
     tag: "Residencial",
   },
   {
     src: "/images/obra-alphaville-recife.jpg",
-    alt: "Equipe técnica executando a montagem de cordoalhas engraxadas em laje na obra Residencial Alphaville Recife",
-    title: "Residencial Alphaville Recife",
-    caption:
-      "Equipe técnica em campo na montagem e posicionamento das cordoalhas engraxadas em laje residencial de alto padrão no Alphaville Recife.",
+    alt: "Residência Alphaville – Jaboatão dos Guararapes montagem das cordoalhas.",
+    title: "Residência Alphaville – Jaboatão dos Guararapes – PE",
+    overlayCaption:
+      "Residência Alphaville – Jaboatão dos Guararapes montagem das cordoalhas.",
     tag: "Residencial",
   },
-  {
-    src: "/images/piso-industrial-protendido.jpg",
-    alt: "Sistema de piso industrial protendido com malha de cordoalhas engraxadas para galpões e centros logísticos",
-    title: "Pisos Industriais Protendidos",
-    caption:
-      "Economia a curto e longo prazo em galpões e centros logísticos, com elevada capacidade de carga e drástica redução de juntas e manutenção.",
-    tag: "Galpões & Logística",
-  },
+  // TODO(cliente): Substituir imagem da Figura 3 ("Desempenho Sem Fissuras")
+  // quando o cliente fornecer a versão legível com a curva côncava para baixo.
   {
     src: "/images/comparativo-viga-protensao.jpg",
     alt: "Comparativo estrutural entre viga de concreto simples, concreto armado convencional e viga com protensão sem ruptura ou fissura",
     title: "Desempenho Sem Fissuras",
-    caption:
-      "A compressão ativa aplicada pelas cordoalhas combate esforços de tração, eliminando fissurações e flechas excessivas na estrutura.",
     tag: "Comportamento Estrutural",
   },
 ];
