@@ -93,7 +93,7 @@ export function AboutAndSystemSection() {
               <strong className="font-medium text-ink-heading">CREA</strong>,
               Normas Técnicas da{" "}
               <strong className="font-medium text-ink-heading">ABNT</strong>{" "}
-              (como NBR 6118 e NBR 14931) e Normas Regulamentadoras (
+              e Normas Regulamentadoras (
               <strong className="font-medium text-ink-heading">NRs</strong>) do
               Ministério do Trabalho e Emprego — impulsionando a produtividade
               da obra, reduzindo o tempo de escoramento com qualidade e

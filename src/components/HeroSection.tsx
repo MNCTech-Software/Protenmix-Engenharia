@@ -20,8 +20,8 @@ export function HeroSection() {
       icon: MapPin,
     },
     {
-      value: "ABNT e NRs",
-      label: "Execução conforme NBR 6118, NBR 14931 e NRs do MTE",
+      value: "Segurança e Qualidade",
+      label: "Processos seguindo as normas técnicas e de segurança do trabalho",
       icon: ShieldCheck,
     },
   ];
