@@ -171,10 +171,31 @@ export const APPLICATION_SHOWCASE: readonly GalleryPhoto[] = [
       "Residência Alphaville – Jaboatão dos Guararapes montagem das cordoalhas.",
     tag: "Residencial",
   },
+  {
+    src: "/images/obra-edificio-adaucto-jose-de-melo.jpg",
+    alt: "Edifício Adaucto José de Melo, executado pela Protenmix Engenharia.",
+    title: "Edifício Adaucto José de Melo",
+    overlayCaption: "Edifício Adaucto José de Melo – concluído.",
+    tag: "Concluído",
+  },
+  {
+    src: "/images/obra-concretagem-adaucto-jose-de-melo.jpg",
+    alt: "Equipe Protenmix em concretagem da laje do Edifício Adaucto José de Melo.",
+    title: "Edifício Adaucto José de Melo – Concretagem",
+    overlayCaption: "Edifício Adaucto José de Melo – concretagem da laje.",
+    tag: "Concretagem",
+  },
+  {
+    src: "/images/obra-argo-smart-flats-porto-de-galinhas.jpg",
+    alt: "Argo Smart Flats em Porto de Galinhas, PE.",
+    title: "Argo Smart Flats – Porto de Galinhas, PE",
+    overlayCaption: "Argo Smart Flats – Porto de Galinhas, PE.",
+    tag: "Residencial",
+  },
   // TODO(cliente): Substituir imagem da Figura 3 ("Desempenho Sem Fissuras")
   // quando o cliente fornecer a versão legível com a curva côncava para baixo.
   {
-    src: "/images/comparativo-viga-protensao.jpg",
+    src: "/images/comparativo-viga-protensao.svg",
     alt: "Comparativo estrutural entre viga de concreto simples, concreto armado convencional e viga com protensão sem ruptura ou fissura",
     title: "Desempenho Sem Fissuras",
     tag: "Comportamento Estrutural",
