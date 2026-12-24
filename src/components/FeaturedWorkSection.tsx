@@ -200,7 +200,7 @@ export function FeaturedWorkSection() {
                       {item.title}
                     </h4>
                     {item.caption && (
-                      <p className="mt-2 text-xs sm:text-sm leading-relaxed text-ink-body">
+                      <p className="mt-2 text-xs sm:text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
                         {item.caption}
                       </p>
                     )}

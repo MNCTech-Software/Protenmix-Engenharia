@@ -8,7 +8,7 @@ export const NAV_ITEMS: readonly NavItem[] = [
   { label: "Protensão", href: "#protensao" },
   { label: "Serviços", href: "#servicos" },
   { label: "Vantagens", href: "#vantagens" },
-  { label: "Obra em Destaque", href: "#obras" },
+  { label: "Obras", href: "#obras" },
   { label: "Orçamento", href: "#orcamento" },
 ];
 
@@ -56,7 +56,7 @@ export const SERVICES_LIST: readonly ServiceItem[] = [
     number: "04",
     title: "Corte de Pontas e Grauteamento",
     description:
-      "Acabamento final das ancoragens com corte técnico das sobras de cordoalhas da ancoragem ativa, colocação de graxa anticorrosiva e preenchimento dos nichos com graute tix.",
+      "Acabamento final das ancoragens ativas com corte técnico das sobras de cordoalhas, colocação de graxa anticorrosiva e preenchimento dos nichos com graute tix.",
     iconName: "scissors",
   },
   {
@@ -88,7 +88,7 @@ export const ADVANTAGES_LIST: readonly AdvantageItem[] = [
   {
     title: "Desforma mais rápida",
     description:
-      "Permite retirar as fôrmas em menos tempo (no ato da protensão), otimizando o giro de equipamentos e a produtividade da obra.",
+      "Permite retirar as fôrmas e escoramentos em menos tempo (no ato da protensão), otimizando o giro de equipamentos e a produtividade da obra.",
     metricTag: "Giro de Fôrmas",
     iconName: "zap",
   },
@@ -172,25 +172,27 @@ export const APPLICATION_SHOWCASE: readonly GalleryPhoto[] = [
     tag: "Residencial",
   },
   {
-    src: "/images/obra-edificio-adaucto-jose-de-melo.jpg",
-    alt: "Edifício Adaucto José de Melo, executado pela Protenmix Engenharia.",
-    title: "Edifício Adaucto José de Melo",
-    overlayCaption: "Edifício Adaucto José de Melo – concluído.",
-    tag: "Concluído",
-  },
-  {
     src: "/images/obra-concretagem-adaucto-jose-de-melo.jpg",
-    alt: "Equipe Protenmix em concretagem da laje do Edifício Adaucto José de Melo.",
+    alt: "Equipe Protenmix em concretagem da laje do Edifício Adaucto José de Melo, Rua do Progresso nº 210 – Soledade.",
     title: "Edifício Adaucto José de Melo – Concretagem",
-    overlayCaption: "Edifício Adaucto José de Melo – concretagem da laje.",
+    overlayCaption:
+      "Edifício Adaucto José de Melo – Rua do Progresso nº 210 – Soledade – concretagem da laje.",
     tag: "Concretagem",
   },
   {
+    src: "/images/obra-edificio-adaucto-jose-de-melo.jpg",
+    alt: "Edifício Adaucto José de Melo, Rua do Progresso nº 210 – Soledade, executado pela Protenmix Engenharia.",
+    title: "Edifício Adaucto José de Melo",
+    overlayCaption:
+      "Edifício Adaucto José de Melo – Rua do Progresso nº 210 – Soledade – concluído.",
+    tag: "Concluído",
+  },
+  {
     src: "/images/obra-argo-smart-flats-porto-de-galinhas.jpg",
-    alt: "Argo Smart Flats em Porto de Galinhas, PE.",
-    title: "Argo Smart Flats – Porto de Galinhas, PE",
-    overlayCaption: "Argo Smart Flats – Porto de Galinhas, PE.",
-    tag: "Residencial",
+    alt: "Argo Smart Flats (em construção) em Porto de Galinhas, PE.",
+    title: "Argo Smart Flats (em construção) – Porto de Galinhas, PE",
+    overlayCaption: "Argo Smart Flats (em construção) – Porto de Galinhas, PE.",
+    tag: "Em construção",
   },
   // TODO(cliente): Substituir imagem da Figura 3 ("Desempenho Sem Fissuras")
   // quando o cliente fornecer a versão legível com a curva côncava para baixo.

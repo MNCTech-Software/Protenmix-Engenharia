@@ -198,7 +198,7 @@ export function Header() {
               <p className="text-xs font-semibold uppercase tracking-wider text-brand-cyan">
                 Atendimento B2B Regional
               </p>
-              <p className="mt-1 text-xs leading-relaxed text-ink-body">
+              <p className="mt-1 text-xs leading-relaxed text-ink-body text-justify hyphens-auto">
                 Execução especializada de protensão em PE, PB, AL e RN.
               </p>
             </div>

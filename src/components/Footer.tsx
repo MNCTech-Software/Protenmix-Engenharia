@@ -31,10 +31,10 @@ export function Footer() {
               <BrandLogo variant="footer" />
             </a>
 
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300">
+            <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300 text-justify">
               Engenharia especializada em{" "}
               <strong className="font-semibold text-white">
-                soluções de protensão
+                execução de protensão
               </strong>
               , atuando em obras residenciais, comerciais e industriais no
               Nordeste com rigor técnico, segurança e eficiência em canteiro.

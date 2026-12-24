@@ -76,7 +76,7 @@ export function ServicesSection() {
                     {service.title}
                   </h3>
 
-                  <p className="mt-2.5 text-sm leading-relaxed text-ink-body">
+                  <p className="mt-2.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
                     {service.description}
                   </p>
                 </div>

@@ -33,7 +33,7 @@ export function QuoteSection() {
             Solicite um Orçamento para sua Obra
           </h2>
 
-          <p className="mt-4 text-base leading-relaxed text-ink-body sm:text-lg">
+          <p className="mt-4 text-base leading-relaxed text-ink-body sm:text-lg text-justify hyphens-auto">
             Caso sua obra esteja projetada em concreto protendido, solicite um
             orçamento, sem compromisso.
           </p>
@@ -51,7 +51,7 @@ export function QuoteSection() {
             <h3 className="mt-4 text-base font-bold text-ink-heading">
               Atendimento Ágil
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink-body">
+            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
               Análise rápida de projetos estruturais e quantitativos para
               composição do seu orçamento.
             </p>
@@ -64,7 +64,7 @@ export function QuoteSection() {
             <h3 className="mt-4 text-base font-bold text-ink-heading">
               Cobertura Regional
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink-body">
+            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
               Recife, Região Metropolitana e estados de{" "}
               <strong className="font-semibold text-ink-heading">
                 PE, PB, AL e RN
@@ -80,7 +80,7 @@ export function QuoteSection() {
             <h3 className="mt-4 text-base font-bold text-ink-heading">
               Suporte Técnico
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink-body">
+            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
               Dúvidas ou maiores informações contacte nosso Suporte Técnico.
             </p>
           </div>

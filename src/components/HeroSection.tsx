@@ -79,7 +79,7 @@ export function HeroSection() {
           </h1>
 
           {/* Subheadline B2B */}
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg sm:leading-relaxed">
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg sm:leading-relaxed text-justify hyphens-auto">
             Executamos o sistema de protensão em total conformidade com o projeto
             estrutural, resultando em estruturas mais econômicas, esbeltas e
             mais duráveis.
