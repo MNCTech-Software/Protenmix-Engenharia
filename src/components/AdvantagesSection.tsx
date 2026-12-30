@@ -36,11 +36,11 @@ export function AdvantagesSection() {
           </div>
           <h2
             id="heading-vantagens"
-            className="mt-3 text-2xl font-bold tracking-normal text-slate-50 sm:text-3xl sm:font-extrabold sm:tracking-[-0.015em] lg:text-4xl"
+            className="mt-3 text-2xl font-bold tracking-normal text-slate-50 sm:text-3xl sm:font-extrabold sm:tracking-[-0.015em] lg:text-4xl text-balance"
           >
             Vantagens da Protensão na Sua Obra
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg text-justify hyphens-auto">
+          <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg text-left text-pretty">
             Ganhos diretos de engenharia, velocidade de cronograma e redução de
             custo global para empreendimentos verticais, comerciais e
             industriais.
@@ -66,7 +66,7 @@ export function AdvantagesSection() {
                     {item.title}
                   </h3>
 
-                  <p className="mt-2.5 text-sm leading-relaxed text-slate-300 text-justify hyphens-auto">
+                  <p className="mt-2.5 text-sm leading-relaxed text-slate-300 text-left text-pretty">
                     {item.description}
                   </p>
                 </div>

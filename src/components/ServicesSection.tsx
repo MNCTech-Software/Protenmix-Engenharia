@@ -44,14 +44,14 @@ export function ServicesSection() {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Cabeçalho da Seção */}
-        <Reveal className="max-w-3xl">
+        <Reveal>
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-brand-cyan">
             <span className="h-px w-6 bg-brand-cyan" aria-hidden="true" />
             <span>Nossos Serviços</span>
           </div>
           <h2
             id="heading-servicos"
-            className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl"
+            className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl text-balance"
           >
             Soluções Completas em Execução de Protensão
           </h2>
@@ -76,7 +76,7 @@ export function ServicesSection() {
                     {service.title}
                   </h3>
 
-                  <p className="mt-2.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
+                  <p className="mt-2.5 text-sm leading-relaxed text-ink-body text-left text-pretty">
                     {service.description}
                   </p>
                 </div>

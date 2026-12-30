@@ -81,7 +81,7 @@ export function FeaturedWorkSection() {
             </div>
             <h2
               id="heading-obras"
-              className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl"
+              className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl text-balance"
             >
               Algumas de nossas obras executadas
             </h2>
@@ -92,14 +92,14 @@ export function FeaturedWorkSection() {
         <Reveal delayMs={80} className="mt-10">
           <div className="overflow-hidden rounded-2xl border border-surface-border bg-surface-concrete p-6 sm:p-8 shadow-card">
             <div className="border-b border-surface-border pb-6">
-              <div className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand-cyan">
+              <h3 className="text-xl sm:text-2xl font-extrabold text-ink-heading">
+                {FEATURED_WORK.title}
+              </h3>
+              <div className="mt-1.5 inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-brand-cyan">
                 <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>{FEATURED_WORK.location}</span>
               </div>
-              <h3 className="mt-1.5 text-xl sm:text-2xl font-extrabold text-ink-heading">
-                {FEATURED_WORK.title}
-              </h3>
-              <p className="mt-2 text-sm sm:text-base text-ink-body">
+              <p className="mt-2.5 text-sm sm:text-base text-ink-body">
                 <strong className="font-semibold text-ink-heading">
                   Escopo executado:
                 </strong>{" "}
@@ -126,23 +126,12 @@ export function FeaturedWorkSection() {
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105"
                   />
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#0B1F2A]/90 via-[#0B1F2A]/20 to-transparent opacity-90 transition-opacity group-hover:opacity-95 group-focus-visible:opacity-95"
-                  />
                   <span className="absolute top-3 left-3 rounded-md bg-[#0B1F2A]/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-sky-200 backdrop-blur-sm border border-white/10">
                     {photo.tag}
                   </span>
                   <div className="absolute top-3 right-3 flex h-9 w-9 items-center justify-center rounded-lg bg-[#0B1F2A]/75 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan">
                     <ZoomIn className="h-4 w-4" aria-hidden="true" />
                   </div>
-                  {photo.overlayCaption && (
-                    <div className="absolute bottom-0 inset-x-0 p-4 sm:p-5">
-                      <p className="text-xs sm:text-sm font-medium leading-snug text-slate-100">
-                        {photo.overlayCaption}
-                      </p>
-                    </div>
-                  )}
                 </button>
               ))}
             </div>
@@ -174,33 +163,25 @@ export function FeaturedWorkSection() {
                       decoding="async"
                       className="h-full w-full object-cover transition-transform duration-500 motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105"
                     />
-                    {item.overlayCaption && (
-                      <div
-                        aria-hidden="true"
-                        className="absolute inset-0 bg-gradient-to-t from-[#0B1F2A]/90 via-[#0B1F2A]/25 to-transparent opacity-90 transition-opacity group-hover:opacity-95 group-focus-visible:opacity-95"
-                      />
-                    )}
                     <span className="absolute top-3 left-3 rounded-md bg-[#0B1F2A]/85 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-200 backdrop-blur-sm border border-white/10">
                       {item.tag}
                     </span>
                     <span className="absolute top-3 right-3 inline-flex h-9 w-9 items-center justify-center rounded-lg bg-[#0B1F2A]/80 text-white backdrop-blur-sm transition-colors group-hover:bg-brand-cyan group-focus-visible:bg-brand-cyan">
                       <ZoomIn className="h-4 w-4" aria-hidden="true" />
                     </span>
-                    {item.overlayCaption && (
-                      <div className="absolute bottom-0 inset-x-0 p-4">
-                        <p className="text-xs sm:text-sm font-medium leading-snug text-slate-100 drop-shadow-sm">
-                          {item.overlayCaption}
-                        </p>
-                      </div>
-                    )}
                   </button>
 
-                  <div className="flex flex-1 flex-col justify-center p-4 sm:p-5">
-                    <h4 className="font-heading text-base font-bold text-ink-heading group-hover:text-brand-cyan transition-colors">
+                  <div className="flex flex-1 flex-col justify-start p-4 sm:p-5">
+                    <h4 className="font-heading text-base font-bold leading-snug text-ink-heading group-hover:text-brand-cyan transition-colors truncate">
                       {item.title}
                     </h4>
+                    {item.location && (
+                      <p className="mt-1 text-xs sm:text-sm font-medium text-ink-body truncate">
+                        {item.location}
+                      </p>
+                    )}
                     {item.caption && (
-                      <p className="mt-2 text-xs sm:text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
+                      <p className="mt-2 text-xs sm:text-sm leading-relaxed text-ink-body text-left text-pretty">
                         {item.caption}
                       </p>
                     )}
@@ -264,6 +245,7 @@ export function FeaturedWorkSection() {
                   {activePhoto.title}
                 </p>
                 <p className="text-xs text-slate-400" aria-live="polite">
+                  {activePhoto.location ? `${activePhoto.location} • ` : ""}
                   Imagem {lightboxIndex + 1} de {allModalPhotos.length} •{" "}
                   {activePhoto.tag}
                 </p>

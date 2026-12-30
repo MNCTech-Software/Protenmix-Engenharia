@@ -31,7 +31,7 @@ export function Footer() {
               <BrandLogo variant="footer" />
             </a>
 
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300 text-justify">
+            <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300 text-left text-pretty">
               Engenharia especializada em{" "}
               <strong className="font-semibold text-white">
                 execução de protensão

@@ -11,7 +11,7 @@ export function HeroSection() {
   const metrics = [
     {
       value: `${company.founder.yearsOfExperience} Anos`,
-      label: `Experiência do ${company.founder.name} na área`,
+      label: `Experiência do ${company.founder.name}`,
       icon: Award,
     },
     {
@@ -72,14 +72,16 @@ export function HeroSection() {
           </div>
 
           {/* H1 Único da Página */}
-          <h1 className="mt-6 font-heading text-3xl font-bold leading-[1.16] tracking-[-0.015em] text-white sm:text-5xl sm:font-extrabold lg:text-[3.35rem]">
-            Execução de Protensão com{" "}
-            <span className="text-brand-cyan">Rigor Técnico</span> e Agilidade em
-            Obra
+          <h1 className="mt-6 font-heading text-[1.75rem] font-bold leading-[1.16] tracking-[-0.015em] text-white sm:text-5xl sm:font-extrabold lg:text-[3.35rem]">
+            <span className="block">Execução de Protensão</span>
+            <span className="block">
+              com <span className="text-brand-cyan">Rigor Técnico</span> e
+            </span>
+            <span className="block">Agilidade em Obra</span>
           </h1>
 
           {/* Subheadline B2B */}
-          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg sm:leading-relaxed text-justify hyphens-auto">
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg sm:leading-relaxed text-left text-pretty">
             Executamos o sistema de protensão em total conformidade com o projeto
             estrutural, resultando em estruturas mais econômicas, esbeltas e
             mais duráveis.

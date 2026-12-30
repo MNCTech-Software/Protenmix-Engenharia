@@ -28,12 +28,12 @@ export function QuoteSection() {
 
           <h2
             id="heading-orcamento"
-            className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl"
+            className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl text-balance"
           >
             Solicite um Orçamento para sua Obra
           </h2>
 
-          <p className="mt-4 text-base leading-relaxed text-ink-body sm:text-lg text-justify hyphens-auto">
+          <p className="mt-4 text-base leading-relaxed text-ink-body sm:text-lg text-center text-pretty">
             Caso sua obra esteja projetada em concreto protendido, solicite um
             orçamento, sem compromisso.
           </p>
@@ -51,7 +51,7 @@ export function QuoteSection() {
             <h3 className="mt-4 text-base font-bold text-ink-heading">
               Atendimento Ágil
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
+            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-left text-pretty">
               Análise rápida de projetos estruturais e quantitativos para
               composição do seu orçamento.
             </p>
@@ -64,7 +64,7 @@ export function QuoteSection() {
             <h3 className="mt-4 text-base font-bold text-ink-heading">
               Cobertura Regional
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
+            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-left text-pretty">
               Recife, Região Metropolitana e estados de{" "}
               <strong className="font-semibold text-ink-heading">
                 PE, PB, AL e RN
@@ -80,8 +80,9 @@ export function QuoteSection() {
             <h3 className="mt-4 text-base font-bold text-ink-heading">
               Suporte Técnico
             </h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-justify hyphens-auto">
-              Dúvidas ou maiores informações contacte nosso Suporte Técnico.
+            <p className="mt-1.5 text-sm leading-relaxed text-ink-body text-left text-pretty">
+              Dúvidas ou maiores informações, contacte nosso Suporte Técnico via
+              e-mail ou WhatsApp.
             </p>
           </div>
         </Reveal>

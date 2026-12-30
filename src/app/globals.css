@@ -24,7 +24,7 @@
   }
 
   body {
-    @apply bg-surface-white text-ink-body font-sans antialiased selection:bg-brand-cyan selection:text-white;
+    @apply bg-surface-white text-ink-body font-sans antialiased hyphens-none selection:bg-brand-cyan selection:text-white;
   }
 
   h1,

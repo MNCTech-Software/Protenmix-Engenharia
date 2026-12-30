@@ -51,23 +51,25 @@ export function AboutAndSystemSection() {
         aria-labelledby="heading-quem-somos"
         className="scroll-mt-24 mx-auto max-w-7xl px-4 pt-16 pb-12 sm:px-6 sm:pt-24 sm:pb-16 lg:px-8"
       >
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
+        <Reveal>
+          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-brand-cyan">
+            <span className="h-px w-6 bg-brand-cyan" aria-hidden="true" />
+            <span>Quem Somos</span>
+          </div>
+
+          <h2
+            id="heading-quem-somos"
+            className="mt-3 text-xl font-extrabold tracking-tight text-ink-heading sm:text-2xl md:text-[1.75rem] lg:text-4xl lg:whitespace-nowrap text-balance"
+          >
+            Execução Focada em{" "}
+            <span className="text-brand-cyan">Produtividade</span>
+          </h2>
+        </Reveal>
+
+        <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
           {/* Narrativa Institucional (7 colunas) */}
           <Reveal className="lg:col-span-7">
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-brand-cyan">
-              <span className="h-px w-6 bg-brand-cyan" aria-hidden="true" />
-              <span>Quem Somos</span>
-            </div>
-
-            <h2
-              id="heading-quem-somos"
-              className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl lg:text-4xl"
-            >
-              Execução Focada em{" "}
-              <span className="text-brand-cyan">Produtividade</span> na Obra
-            </h2>
-
-            <p className="mt-5 text-base leading-relaxed text-ink-body sm:text-lg text-justify hyphens-auto">
+            <p className="text-base leading-relaxed text-ink-body sm:text-lg text-justify">
               A{" "}
               <strong className="font-semibold text-ink-heading">
                 Protenmix Engenharia
@@ -87,7 +89,7 @@ export function AboutAndSystemSection() {
               em sua trajetória na engenharia.
             </p>
 
-            <p className="mt-4 text-base leading-relaxed text-ink-body text-justify hyphens-auto">
+            <p className="mt-4 text-base leading-relaxed text-ink-body text-justify">
               Nossa atuação é pautada pelo rigor técnico e pela total
               conformidade com as exigências do{" "}
               <strong className="font-medium text-ink-heading">CREA</strong>,
@@ -141,7 +143,7 @@ export function AboutAndSystemSection() {
                 </div>
               </div>
 
-              <blockquote className="mt-4 rounded-lg border border-brand-cyan/20 bg-white p-4 text-sm sm:text-base font-medium italic leading-relaxed text-ink-heading">
+              <blockquote className="mt-4 rounded-lg border border-brand-cyan/20 bg-white p-4 text-sm sm:text-base font-medium italic leading-relaxed text-ink-heading text-left text-pretty">
                 “Atuamos integrados à engenharia da sua construtora, executando
                 a protensão rigorosamente conforme o projeto estrutural
                 fornecido.”
@@ -220,7 +222,7 @@ export function AboutAndSystemSection() {
 
             <h2
               id="heading-protensao"
-              className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl"
+              className="mt-3 text-2xl font-extrabold tracking-tight text-ink-heading sm:text-3xl text-balance"
             >
               Concreto Protendido &amp; Sistema de Protensão
             </h2>
@@ -292,7 +294,7 @@ export function AboutAndSystemSection() {
                     Protensão com Cordoalhas Engraxadas
                   </h3>
                 </div>
-                <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-body text-justify hyphens-auto">
+                <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-body text-left text-pretty">
                   Sistema líder em{" "}
                   <strong className="font-semibold text-ink-heading">
                     edifícios residenciais, comerciais, casas de alto padrão,
@@ -306,7 +308,7 @@ export function AboutAndSystemSection() {
                   </strong>
                   .
                 </p>
-                <p className="mt-3 text-sm sm:text-base leading-relaxed text-ink-body text-justify hyphens-auto">
+                <p className="mt-3 text-sm sm:text-base leading-relaxed text-ink-body text-left text-pretty">
                   Essa tecnologia permite o livre deslizamento do aço durante o
                   tensionamento pós-concretagem,{" "}
                   <strong className="font-semibold text-ink-heading">
@@ -333,7 +335,7 @@ export function AboutAndSystemSection() {
                     O Princípio do Concreto Protendido
                   </h3>
                 </div>
-                <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-body text-justify hyphens-auto">
+                <p className="mt-4 text-sm sm:text-base leading-relaxed text-ink-body text-left text-pretty">
                   Consiste na introdução de cabos de aço de alta resistência
                   tensionados estrategicamente para aplicar{" "}
                   <strong className="font-semibold text-ink-heading">
@@ -342,7 +344,7 @@ export function AboutAndSystemSection() {
                   , compensando de forma ativa os esforços de tração gerados
                   pelas cargas de utilização.
                 </p>
-                <p className="mt-3 text-sm sm:text-base leading-relaxed text-ink-body text-justify hyphens-auto">
+                <p className="mt-3 text-sm sm:text-base leading-relaxed text-ink-body text-left text-pretty">
                   O resultado direto para a obra são elementos estruturais mais
                   esbeltos, rigoroso{" "}
                   <strong className="font-semibold text-ink-heading">
